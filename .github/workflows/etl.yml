@@ -28,5 +28,5 @@ jobs:
       - name: Run Transform
         run: python scripts/transform.py
 
-      - name: Run Load
-        run: python scripts/load.py
+      # - name: Run Load
+        # run: python scripts/load.py
